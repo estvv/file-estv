@@ -1,35 +1,43 @@
-# Node
+# >>> estv: shared block, edit it in vps-manager-estv/templates/gitignore
 node_modules/
 dist/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+/data/
+/backups/
+/Makefile
+docker-compose.override.yml
+.DS_Store
+.vscode/
+.idea/
+# <<< estv
+
+# Project
+# Node
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
 # Environment
-.env
-!.env.example
 
 # Build
 build/
 
 # IDE
-.vscode/
-.idea/
 *.swp
 *.swo
 *~
 
 # OS
-.DS_Store
 Thumbs.db
 
 # Logs
-*.log
 logs/
 
 # Uploads
 uploads/
 *.db
 *.db-journal
-
-Makefile

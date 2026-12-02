@@ -30,6 +30,7 @@ const limiter = rateLimit({
 app.get('/health', (_req, res) => {
   res.json({
     status: 'ok',
+    commit: process.env.APP_COMMIT || 'dev',
     timestamp: new Date().toISOString()
   });
 });

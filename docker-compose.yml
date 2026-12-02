@@ -13,6 +13,7 @@ services:
       - ./data:/app/data
     environment:
       - PORT=8080
+      - APP_COMMIT=${APP_COMMIT:-}
       - MAX_FILE_SIZE=52428800
       - NODE_ENV=production
     restart: unless-stopped
